@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h2>Your Private Notes</h2>
+        <div>
+            <span id="userInfo" style="margin-right: 15px;"></span>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+    <input id="title" placeholder="Title">
+    <textarea id="content" placeholder="Content"></textarea>
+    <button onclick="createNote()">Add Note</button>
+    <div id="notes"></div>
+    <script src="app.js"></script>
+    <script>
+        window.onload = loadNotes
+    </script>
+</body>
+
+</html>
